@@ -1,0 +1,18 @@
+Q7. (10 marks) – Build Customer 360 for bank: key entities, personalization data points, marketing KPIs?
+
+For a bank, Customer 360  combines data from accounts, cards, loans, mobile apps, and branch visits.
+Each customer profile shows their balances, spending patterns, preferred channels, and responses to past campaigns.
+Using this, the bank can understand habits like how often the customer transacts, what products they use, and when they are likely to respond to offers.
+Important data points include income flow, payment history, favorite merchant types, and engagement on the app or website.
+From this data, marketing teams can track KPIs such as customer lifetime value, cross-sell or upgrade rates, churn, and campaign success.
+
+
+Q8. Case Study – Predict Premium Card Upgrades?
+
+In this case, the bank wants to predict which customers are most likely to upgrade to a premium credit card.
+Airbyte is used first to bring data from systems like core banking, CRM, and app analytics into one warehouse such as Snowflake.
+Next, PySpark processes this large data and creates useful features like spending trends, payment regularity, or credit utilization.
+These features are stored in a feature store so that models can use consistent data every time.
+A prediction model is then trained to assign a probability of upgrade to each customer.
+The results are shown on a dashboard where marketing teams can view top prospects, plan personalized offers, and track conversion.
+This setup helps the bank focus its promotions on customers most likely to upgrade, saving cost and improving ROI.
